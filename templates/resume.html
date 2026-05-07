@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Natthida Tanorthong</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=DM+Serif+Display:ital@0;1&display=swap');
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #F0F0E9;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 14px;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 3rem 1rem;
+    }
+
+    .resume {
+      width: 100%;
+      max-width: 680px;
+      color: #2e1f17;
+    }
+
+    /* Header */
+    .r-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      padding-bottom: 1.5rem;
+      border-bottom: 1.5px solid #d6cfc4;
+      margin-bottom: 2rem;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .r-name {
+      font-family: 'DM Serif Display', serif;
+      font-size: 2.4rem;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      line-height: 1;
+      color: #3d2115;
+      margin-bottom: 4px;
+    }
+
+    .r-sub {
+      font-size: 13px;
+      color: #7a5a4a;
+      font-style: italic;
+      font-family: 'DM Serif Display', serif;
+    }
+
+    .r-contacts {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      text-align: right;
+      font-size: 12.5px;
+      color: #7a5a4a;
+    }
+
+    .r-contacts a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .r-contacts span {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 6px;
+    }
+
+    .r-contacts i {
+      font-size: 13px;
+      opacity: 0.7;
+    }
+
+    /* Sections */
+    .r-section {
+      margin-bottom: 1.75rem;
+    }
+
+    .r-section-label {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #9b7060;
+      margin-bottom: 0.85rem;
+      padding-bottom: 6px;
+      border-bottom: 0.5px solid #d6cfc4;
+    }
+
+    /* Education */
+    .r-edu-name {
+      font-weight: 500;
+      font-size: 14px;
+      color: #3d2115;
+    }
+
+    .r-edu-prog {
+      font-size: 13px;
+      color: #7a5a4a;
+      margin-top: 2px;
+    }
+
+    /* Skills */
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .skill-pill {
+      background: #e8e3db;
+      border: 0.5px solid #c9bfb4;
+      border-radius: 100px;
+      padding: 5px 14px;
+      font-size: 12.5px;
+      color: #4a3028;
+    }
+
+    .skill-pill.accent {
+      background: #694535;
+      border-color: #4d3025;
+      color: #f5ede8;
+    }
+
+    /* Project card */
+    .project-card {
+      border: 0.5px solid #d6cfc4;
+      border-radius: 12px;
+      padding: 1rem 1.15rem;
+      background: #eae9e1;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .project-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .project-name {
+      font-weight: 500;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      color: #3d2115;
+    }
+
+    .proj-badge {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      background: #694535;
+      color: #f5ede8;
+      border: none;
+      padding: 3px 10px;
+      border-radius: 100px;
+    }
+
+    .project-desc {
+      font-size: 13px;
+      color: #7a5a4a;
+      line-height: 1.55;
+    }
+
+    .dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: #694535;
+      display: inline-block;
+      margin-bottom: 1px;
+      flex-shrink: 0;
+    }
+  </style>
+</head>
+<body>
+  <main class="resume">
+    <header class="r-header">
+      <div>
+        <h1 class="r-name">Natthida Tanorthong</h1>
+        <p class="r-sub">ux/ui designer &amp; front-end developer</p>
+      </div>
+      <div class="r-contacts">
+        <span><i class="ti ti-phone"></i> 090-029-5431</span>
+        <span><i class="ti ti-mail"></i> natthida_tanorthong@cmu.ac.th</span>
+        <span><i class="ti ti-brand-github"></i> <a href="https://github.com/nattidas-05/">github.com/nattidas-05</a></span>
+        <span><i class="ti ti-id"></i> 672110231</span>
+      </div>
+    </header>
+
+    <section class="r-section">
+      <p class="r-section-label">Education</p>
+      <p class="r-edu-name">Chiang Mai University</p>
+      <p class="r-edu-prog">Digital Industry Integration Program (DII)</p>
+    </section>
+
+    <section class="r-section">
+      <p class="r-section-label">Technical Skills</p>
+      <div class="skills-grid">
+        <span class="skill-pill accent">UX/UI Design</span>
+        <span class="skill-pill accent">Figma</span>
+        <span class="skill-pill accent">Design Systems</span>
+        <span class="skill-pill">Wireframing</span>
+        <span class="skill-pill">Prototyping</span>
+        <span class="skill-pill">HTML / CSS / JavaScript</span>
+      </div>
+    </section>
+
+    <section class="r-section">
+      <p class="r-section-label">Key Projects</p>
+      <div class="project-card">
+        <div class="project-card-top">
+          <span class="project-name">
+            <span class="dot"></span>
+            NinjaLingo
+          </span>
+          <span class="proj-badge">Production</span>
+        </div>
+        <p class="project-desc">
+          Contributed to the UX/UI design and QA testing of a flashcard web application built to help users study and track their learning progress.
+        </p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
